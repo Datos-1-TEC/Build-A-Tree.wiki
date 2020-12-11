@@ -11,7 +11,7 @@
 
 #### Profesor: Isaac Ramírez Herrera
 #### Estudiantes:
-#### Juan Peña
-#### Max Garro
-#### Ignacio Morales
-#### Michael Valverde
+#### Juan Peña Rostrán
+#### Max Garro Mora
+#### Ignacio Morales Chang
+#### Michael Valverde Navarro
